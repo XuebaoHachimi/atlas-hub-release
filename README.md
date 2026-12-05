@@ -3,10 +3,11 @@
 **AtlasHub** 是一款面向小米手环（Xiaomi Vela）的腕上游戏平台：在安卓手机安装 AtlasHub 完成蓝牙连接与游戏推送后，手环端可脱离手机全屏原生离线游玩。
 
 - 官方网站：[https://atlas.easejun.cn](https://atlas.easejun.cn)
+- 夸克网盘：[点击打开](https://pan.quark.cn/s/ca095ced264f)
 - 官方 QQ 频道：[加入频道](https://pd.qq.com/s/d57rd4ztzc?b=5)
 - 官方 QQ 群：[加入交流群](https://qm.qq.com/q/GUtwo7B8se)
 - 全部发行版本：[Releases](https://github.com/XuebaoHachimi/atlas-hub-release/releases)
-- 最新版直链下载（发版上传 `AtlasHub.apk` 后生效）：[AtlasHub.apk](https://github.com/XuebaoHachimi/atlas-hub-release/releases/latest/download/AtlasHub.apk)
+- 最新版直链下载：[AtlasHub.apk](https://github.com/XuebaoHachimi/atlas-hub-release/releases/latest/download/AtlasHub.apk)
 
 > 本仓库仅用于公开分发 AtlasHub 客户端安装包（Releases）与使用说明，不含项目源码。
 
